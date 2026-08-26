@@ -762,71 +762,272 @@ footer {
     transform: translateY(0);
 }
 
-/* Responsive Design */
-@media (max-width: 992px) {
-    .hero-container, .about-grid, .contact-grid {
-        flex-direction: column;
-        grid-template-columns: 1fr;
-    }
-    
-    .hero-content {
-        text-align: center;
-        order: 2;
-    }
-    
-    .hero-image-wrapper {
-        order: 1;
-        margin-bottom: 2rem;
-    }
-    
-    .hero-title {
-        font-size: 2.8rem;
-    }
-    
-    .hero-buttons {
-        justify-content: center;
-    }
-    
-    .social-links {
-        justify-content: center;
+/* ==========================================================================
+   Comprehensive Multi-Device Responsive System
+   ========================================================================== */
+
+/* 1. Large Screens & Desktops (> 1200px) */
+@media (min-width: 1400px) {
+    section {
+        max-width: 1320px;
     }
 }
 
+/* 2. Laptops & Tablets (Landscape) (992px to 1199px) */
+@media (max-width: 1199px) {
+    section {
+        padding: 5rem 2rem;
+    }
+    
+    .hero-title {
+        font-size: 3rem;
+    }
+    
+    .about-grid {
+        gap: 2.5rem;
+    }
+}
+
+/* 3. Tablets (Portrait) (769px to 991px) */
+@media (max-width: 991px) {
+    nav {
+        padding: 1.2rem 1.5rem;
+    }
+
+    #hero {
+        padding-top: 6rem;
+        min-height: auto;
+    }
+
+    .hero-container {
+        flex-direction: column;
+        text-align: center;
+        gap: 2.5rem;
+    }
+
+    .hero-content {
+        order: 2;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .hero-intro {
+        max-width: 600px;
+    }
+
+    .hero-image-wrapper {
+        order: 1;
+        margin-bottom: 1rem;
+    }
+
+    .profile-img-container {
+        width: clamp(250px, 45vw, 320px);
+        height: clamp(250px, 45vw, 320px);
+    }
+
+    .hero-buttons {
+        justify-content: center;
+    }
+
+    .social-links {
+        justify-content: center;
+    }
+
+    .about-grid {
+        grid-template-columns: 1fr;
+        gap: 3rem;
+    }
+
+    .contact-grid {
+        grid-template-columns: 1fr;
+        gap: 3rem;
+    }
+
+    h2 {
+        font-size: 2.2rem;
+    }
+}
+
+/* 4. Mobile Devices & Small Tablets (<= 768px) */
 @media (max-width: 768px) {
+    section {
+        padding: 4rem 1.25rem;
+    }
+
     .mobile-menu-btn {
         display: block;
+        z-index: 1002;
     }
-    
+
     .nav-links {
         position: fixed;
-        top: 70px;
+        top: 0;
         right: -100%;
         flex-direction: column;
-        background: var(--bg-dark);
-        width: 250px;
+        justify-content: center;
+        background: rgba(5, 5, 10, 0.96);
+        backdrop-filter: blur(20px);
+        -webkit-backdrop-filter: blur(20px);
+        width: 80%;
+        max-width: 300px;
         height: 100vh;
-        padding: 2rem;
-        transition: right 0.3s ease;
+        padding: 3rem 2rem;
+        transition: right 0.4s cubic-bezier(0.16, 1, 0.3, 1);
         border-left: 1px solid var(--border-color);
+        box-shadow: -10px 0 30px rgba(0, 0, 0, 0.8);
+        z-index: 1001;
     }
-    
+
     .nav-links.active {
         right: 0;
     }
-    
+
+    .nav-links li {
+        width: 100%;
+        text-align: center;
+    }
+
+    .nav-links a {
+        font-size: 1.1rem;
+        display: block;
+        padding: 0.8rem 0;
+    }
+
+    .hero-title {
+        font-size: 2.4rem;
+    }
+
+    .typewriter-container {
+        font-size: 1.2rem;
+        height: 35px;
+    }
+
+    .floating-tech {
+        width: 42px;
+        height: 42px;
+        font-size: 1.2rem;
+    }
+
+    .tech-1 { top: 5%; left: 0%; }
+    .tech-2 { bottom: 10%; right: 0%; }
+    .tech-3 { top: 75%; left: 5%; }
+
+    .skills-grid {
+        grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+        gap: 1rem;
+    }
+
+    .projects-grid {
+        grid-template-columns: repeat(auto-fill, minmax(270px, 1fr));
+        gap: 1.5rem;
+    }
+
     .timeline::before {
-        left: 0;
+        left: 10px;
     }
-    
+
     .timeline-item {
-        padding-left: 30px;
+        padding-left: 35px;
     }
-    
+
     .timeline-dot {
-        left: -6px;
+        left: 4px;
+        top: 8px;
     }
-    
+
+    .timeline-content {
+        padding: 1.25rem;
+    }
+}
+
+/* 5. Small Mobile Phones & Foldables (<= 480px) */
+@media (max-width: 480px) {
+    section {
+        padding: 3.5rem 1rem;
+    }
+
+    .hero-title {
+        font-size: 2rem;
+    }
+
+    .hero-intro {
+        font-size: 0.95rem;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        width: 100%;
+        gap: 0.8rem;
+    }
+
+    .hero-buttons .btn {
+        width: 100%;
+        text-align: center;
+    }
+
+    .profile-img-container {
+        width: 220px;
+        height: 220px;
+    }
+
+    .about-stats {
+        grid-template-columns: 1fr 1fr;
+        gap: 0.8rem;
+    }
+
+    .stat-card {
+        padding: 1rem 0.5rem;
+    }
+
+    .stat-num {
+        font-size: 1.8rem;
+    }
+
+    .stat-text {
+        font-size: 0.8rem;
+    }
+
+    .info-list li {
+        flex-direction: column;
+        gap: 0.2rem;
+    }
+
+    .info-label {
+        width: 100%;
+        font-weight: 600;
+        color: var(--primary);
+    }
+
     .projects-grid {
         grid-template-columns: 1fr;
     }
+
+    .services-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .project-filters {
+        gap: 0.5rem;
+    }
+
+    .filter-btn {
+        padding: 0.4rem 0.7rem;
+        font-size: 0.85rem;
+    }
 }
+
+/* 6. Landscape Mode Adjustments for Phones */
+@media (max-height: 500px) and (orientation: landscape) {
+    #hero {
+        min-height: auto;
+        padding-top: 5rem;
+        padding-bottom: 3rem;
+    }
+
+    .nav-links {
+        height: 100vh;
+        overflow-y: auto;
+    }
+}
+
