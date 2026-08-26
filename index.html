@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Developer Portfolio</title>
+    <meta name="description" content="Premium Software Developer Portfolio">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@400;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Animated Background -->
+    <div class="aurora-bg"></div>
+
+    <!-- Navigation -->
+    <nav id="navbar">
+        <a href="#hero" class="nav-brand" id="nav-brand-name">DevName</a>
+        <ul class="nav-links" id="nav-links">
+            <li><a href="#hero">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div style="display: flex; gap: 1rem; align-items: center;">
+            <a href="Venish.pdf" class="btn btn-outline" id="nav-resume-btn"
+                style="padding: 0.5rem 1rem; font-size: 0.9rem;">Resume</a>
+            <button class="mobile-menu-btn" id="mobile-menu-btn">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero">
+        <div class="hero-container">
+            <div class="hero-content reveal">
+                <div class="badge">Available for Opportunities</div>
+                <h3 class="gradient-text" id="hero-greeting" style="font-size: 1.5rem; margin-bottom: 0.5rem;">Hello,
+                    I'm</h3>
+                <h1 class="hero-title" id="hero-name">Venish Developer</h1>
+                <div class="typewriter-container">
+                    <span id="typewriter-text"></span><span class="cursor">|</span>
+                </div>
+                <p class="hero-intro" id="hero-intro"></p>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary">View My Work</a>
+                    <a href="#contact" class="btn btn-outline">Contact Me</a>
+                </div>
+                <div class="social-links" id="hero-social-links">
+                    <!-- Injected by JS -->
+                </div>
+            </div>
+            <div class="hero-image-wrapper reveal">
+                <div class="profile-img-container">
+                    <img src="WhatsApp Image 2026-08-26 at 9.09.57 AM.jpeg" alt="Profile" class="profile-img"
+                        id="hero-img">
+                    <div class="floating-tech tech-1"><i class="fa-brands fa-react"></i></div>
+                    <div class="floating-tech tech-2"><i class="fa-brands fa-python"></i></div>
+                    <div class="floating-tech tech-3"><i class="fa-solid fa-database"></i></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+        <h2 class="reveal">About Me</h2>
+        <div class="about-grid">
+            <div class="glass reveal" style="padding: 2rem; border-radius: 20px;">
+                <p id="about-description" style="font-size: 1.1rem; line-height: 1.8; color: var(--text-main);"></p>
+
+                <ul class="info-list" id="about-info-list">
+                    <!-- Injected by JS -->
+                </ul>
+
+                <a href="Venish.pdf" class="btn btn-primary" id="about-resume-btn" style="margin-top: 1rem;">Download
+                    Resume</a>
+            </div>
+            <div class="about-stats reveal">
+                <div class="glass stat-card">
+                    <div class="stat-num" id="stat-exp">0+</div>
+                    <div class="stat-text">Years Experience</div>
+                </div>
+                <div class="glass stat-card">
+                    <div class="stat-num" id="stat-proj">0</div>
+                    <div class="stat-text">Projects Completed</div>
+                </div>
+                <div class="glass stat-card">
+                    <div class="stat-num" id="stat-tech">0</div>
+                    <div class="stat-text">Technologies</div>
+                </div>
+                <div class="glass stat-card">
+                    <div class="stat-num" id="stat-cert">0</div>
+                    <div class="stat-text">Certifications</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills">
+        <h2 class="reveal">My Skills</h2>
+        <div id="skills-container" class="reveal">
+            <!-- Injected by JS -->
+        </div>
+    </section>
+
+    <!-- Experience & Education Section -->
+    <section id="experience" style="display: flex; flex-direction: column; gap: 4rem;">
+        <div>
+            <h2 class="reveal">Experience</h2>
+            <div class="timeline reveal" id="experience-timeline">
+                <!-- Injected by JS -->
+            </div>
+        </div>
+
+        <div id="education">
+            <h2 class="reveal">Education</h2>
+            <div class="timeline reveal" id="education-timeline">
+                <!-- Injected by JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects">
+        <h2 class="reveal">Featured Projects</h2>
+        <div class="project-filters reveal" id="project-filters">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="web">Web</button>
+            <button class="filter-btn" data-filter="frontend">Frontend</button>
+            <button class="filter-btn" data-filter="backend">Backend</button>
+            <button class="filter-btn" data-filter="fullstack">Full Stack</button>
+            <button class="filter-btn" data-filter="python">Python</button>
+        </div>
+        <div class="projects-grid reveal" id="projects-grid">
+            <!-- Injected by JS -->
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services">
+        <h2 class="reveal">My Services</h2>
+        <div class="services-grid reveal" id="services-grid">
+            <!-- Injected by JS -->
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <h2 class="reveal">Get In Touch</h2>
+        <div class="contact-grid">
+            <div class="contact-info reveal">
+                <h3>Let's Work Together</h3>
+                <p>I'm currently available for freelance work and full-time opportunities. If you have a project that
+                    you want to get started, think you need my help with something or just fancy saying hey, then get in
+                    touch.</p>
+
+                <div id="contact-details">
+                    <!-- Injected by JS -->
+                </div>
+            </div>
+
+            <div class="glass reveal" style="padding: 2.5rem; border-radius: 20px;">
+                <form id="contact-form">
+                    <div class="form-group">
+                        <input type="text" id="name" class="form-control" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" class="form-control" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="text" id="subject" class="form-control" placeholder="Subject" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" class="form-control" placeholder="Your Message" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary form-submit">Send Message</button>
+                    <div class="success-message" id="success-msg">Message sent successfully! I will get back to you
+                        soon.</div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-logo" id="footer-name">DevName</div>
+            <p>Building the future of the web, one line of code at a time.</p>
+            <div class="footer-social" id="footer-social-links">
+                <!-- Injected by JS -->
+            </div>
+            <div class="copyright">
+                &copy; <span id="current-year"></span> <span id="copyright-name"></span>. Designed & Developed with ❤️
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="data.js"></script>
+    <script src="app.js"></script>
+</body>
+
+</html>
